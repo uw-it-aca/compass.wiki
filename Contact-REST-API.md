@@ -22,5 +22,5 @@ Allowed values
 * appointment
 * quick-question
 
-**checkin_date** [Integer]
+**checkin_date** [String]
 The timestamp of the contact event, in ISO 8601 format with timezone.  Eg 2023-03-27T23:41:45-7:00 (local timezone) or 2023-03-27T23:41:45Z (UTC)
