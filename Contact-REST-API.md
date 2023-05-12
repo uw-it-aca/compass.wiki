@@ -1,26 +1,36 @@
-API endpoint for ingesting OMAD contacts from the check-ins system
+This REST endpoint supports POSTing of check-ins for OMAD student contacts. Authorization is controlled by token.
 
-/api/v1//contact/omad/
 
-`{
-    adviser_netid: ""
-    student_systemkey: "",
-    contact_type: "",
-    checkin_date: "<CURRENT_TIMESTAMP>"
-}`
+
+POST /api/v1/contact/omad/
+
+Request Header:
+
+    Authorization: Token <token value>
+
+Request Body:
+```
+{
+    adviser_netid: "javerage"
+    student_systemkey: "01234",
+    contact_type: "appointment",
+    checkin_date: "2023-05-12T13:41:45-7:00"
+}
+```
+
 
 **adviser_netid** [String]
-The NETID of the advisor associated with the contact
+NETID of the advisor associated with the contact
 
 **student_systemkey** [String]
-The System Key of the student associated with the contact
+System Key of the student associated with the contact
 
 **contact_type** [String]
-The type associated with the contact event.  
+Type associated with the contact event.  
 
 Allowed values
 * appointment
 * quick-question
 
 **checkin_date** [String]
-The timestamp of the contact event, in ISO 8601 format with timezone.  Eg 2023-03-27T23:41:45-7:00 (local timezone) or 2023-03-27T23:41:45Z (UTC)
+Timestamp of the contact event, in ISO 8601 format with timezone.  Eg 2023-03-27T23:41:45-7:00 (local timezone) or 2023-03-27T23:41:45Z (UTC)
