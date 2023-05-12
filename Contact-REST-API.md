@@ -2,12 +2,12 @@ API endpoint for ingesting OMAD contacts from the check-ins system
 
 /api/v1//contact/omad/
 
-`{
+```{
     adviser_netid: ""
     student_systemkey: "",
     contact_type: "",
-    checkin_date: <CURRENT_TIMESTAMP>
-}`
+    checkin_date: "<CURRENT_TIMESTAMP>"
+}```
 
 **adviser_netid** [String]
 The NETID of the advisor associated with the contact
