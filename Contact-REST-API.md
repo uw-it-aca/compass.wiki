@@ -15,6 +15,7 @@ Request Body:
     student_systemkey: "01234",
     contact_type: "appointment",
     checkin_date: "2023-05-12T13:41:45-7:00"
+    trans_id: 12345
 }
 ```
 
@@ -34,3 +35,6 @@ Allowed values
 
 **checkin_date** [String]
 Timestamp of the contact event, in ISO 8601 format with timezone.  Eg 2023-03-27T23:41:45-7:00 (local timezone) or 2023-03-27T23:41:45Z (UTC)
+
+**trans_id** [Integer] [optional]
+The transaction id (trans_id) of the check in.
