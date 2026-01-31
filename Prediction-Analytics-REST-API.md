@@ -16,8 +16,11 @@ Sample Request Body:
 Note: Upload will fail validation if values for "uw_netid", "course_code", or "pred" are missing from any row.  It will also fail if there are no rows of data.
 
 Response Codes:
+
 201 - Upload passed validation and successfully saved
+
 400 - Upload failed validation or was otherwise unreadable
+
 401 - Unauthorized, missing or incorrect auth header
 
 
