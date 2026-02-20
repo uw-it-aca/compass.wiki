@@ -6,6 +6,7 @@ POST /api/v1/analytics/predictions/
 Request Header:
 
     Authorization: Token <token value>
+    Content-Type: application/json
 
 Sample Request Body:
 ```
